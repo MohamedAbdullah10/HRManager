@@ -17,3 +17,5 @@ obj/
 *.dbmdl
 *.cache
 *.vsidx
+config.bat
+node_modules
